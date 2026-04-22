@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="netty-transport-4.1.94.Final">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/Downloads/netty-transport-4.1.94.Final.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/netty-buffer-4.1.94.Final.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/netty-common-4.1.94.Final.jar!/" />
+      <root url="jar://$USER_HOME$/Downloads/netty-handler-4.1.94.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
